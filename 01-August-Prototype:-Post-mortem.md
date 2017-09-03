@@ -3,6 +3,9 @@ I wanted to make a twin-stick action shooter, since I had been playing a lot of 
 
 Missing enemies depleats the meter as well as getting hit or colliding with monsters. Hitting and killing monsters fills the meter.
 
+## Notes on the progress ##
+Voxel models made in [MagicaVoxel](https://ephtracy.github.io/). Used VoxelToUnity package from Unity asset store for import (couldn't find link to store page right now).
+
 ## What I got into the prototype ##
 1. Domination meter that affects game speed, enemy spawning, player speed / weapon, and a number of other game elements
 2. Basic game loop with intro screen / instructions, game, win condition and game over condition. Win least finished.

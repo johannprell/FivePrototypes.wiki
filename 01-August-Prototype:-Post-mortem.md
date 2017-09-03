@@ -12,7 +12,7 @@ Missing enemies depleats the meter as well as getting hit or colliding with mons
 6. Super basic random placements of obstacles
 7. Player movement and dodge states, both logic, graphics and sound
 
-## hings I wanted that didn't make it ##
+## Things I wanted that didn't make it ##
 1. Dynamic music during main game that reacts to meter
 2. General lack of SFX
 3. One additional enemy type

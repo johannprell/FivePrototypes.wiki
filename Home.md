@@ -6,7 +6,7 @@ It's that folder, somewhere in a corner of your hardrive, where unfinished games
 The mere existence of this place is shameful and will drain all of your lifeforce if you let it.
 But not anymore! 
 
-August through December 2017 I will make one little game prototype each month. They should ideally be very different from each other. They are all going to be really bad. The only point is to only work on each prototype for a month and then call it done, whatever state it is in.
+August through December 2017 I will make one little game prototype each month. They should ideally be very different from each other. They should be playable. They are all going to be really bad. The only point is to only work on each prototype for a month and then call it done, whatever state it is in.
 
 ## What I hope to achieve ##
 1. Five really bad prototypes

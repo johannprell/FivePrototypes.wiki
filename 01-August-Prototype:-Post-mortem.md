@@ -1,5 +1,7 @@
 # Domination #
-I wanted to make a twin-stick action shooter, since I had been playing a lot of *Nuclear Throne* and *Enter the Gungeon* recently. The little design twist I added was having one "Domination meter" that acts as both life and progress bar. Missing enemies depleats the meter as well as getting hit or colliding with monsters. Hitting and killing monsters fills the meter.
+I wanted to make a twin-stick action shooter, since I had been playing a lot of *Nuclear Throne* and *Enter the Gungeon* recently. The little design twist I added was having one "Domination meter" that acts as both life and progress bar. 
+
+Missing enemies depleats the meter as well as getting hit or colliding with monsters. Hitting and killing monsters fills the meter.
 
 ## What I got into the prototype ##
 1. Domination meter that affects game speed, enemy spawning, player speed / weapon, and a number of other game elements

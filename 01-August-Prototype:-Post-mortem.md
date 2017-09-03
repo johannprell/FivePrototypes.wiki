@@ -21,3 +21,5 @@ Missing enemies depleats the meter as well as getting hit or colliding with mons
 
 # Things I learned #
 The one month constraint helps a lot. Working on something here and there for 10 min or one hour at the time adds up.
+
+I overscoped this first prototype a bit, but not all that much. Want to make next one even smaller. Looking forward to trying something very different next.

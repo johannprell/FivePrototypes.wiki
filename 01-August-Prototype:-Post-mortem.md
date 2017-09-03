@@ -7,7 +7,7 @@ Missing enemies depleats the meter as well as getting hit or colliding with mons
 1. Domination meter that affects game speed, enemy spawning, player speed / weapon, and a number of other game elements
 2. Basic game loop with intro screen / instructions, game, win condition and game over condition. Win least finished.
 3. Enough balance to be able to play through game
-4. Three different weapon types for player, switched when filling domination meter
+4. Three different weapons for player
 5. Camera zooms out when filling meter
 6. Super basic random placements of obstacles
 7. Player movement and dodge states, both logic, graphics and sound
